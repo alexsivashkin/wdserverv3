@@ -1,0 +1,34 @@
+/* App-specific styles */
+
+/* Animation for tab switching */
+@keyframes slide-in-bottom {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in {
+  animation: slide-in-bottom 0.5s ease-out forwards;
+}
+
+/* Custom selection color */
+::selection {
+  background: hsl(265 89% 58% / 0.3);
+  color: white;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid hsl(265 89% 58%);
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for all interactive elements */
+button, a, input, select {
+  transition: all 0.2s ease;
+}
